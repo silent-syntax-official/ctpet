@@ -1,0 +1,577 @@
+black {
+  display: inline;
+  color: black;
+}
+white {
+  display: inline;
+  color: white;
+}
+gray {
+  display: inline;
+  color: gray;
+}
+silver {
+  display: inline;
+  color: silver;
+}
+red {
+  display: inline;
+  color: red;
+}
+green {
+  display: inline;
+  color: green;
+}
+blue {
+  display: inline;
+  color: blue;
+}
+yellow {
+  display: inline;
+  color: yellow;
+}
+lime {
+  display: inline;
+  color: lime;
+}
+aqua {
+  display: inline;
+  color: aqua;
+}
+teal {
+  display: inline;
+  color: teal;
+}
+navy {
+  display: inline;
+  color: navy;
+}
+maroon {
+  display: inline;
+  color: maroon;
+}
+fuchsia {
+  display: inline;
+  color: fuchsia;
+}
+purple {
+  display: inline;
+  color: purple;
+}
+olive {
+  display: inline;
+  color: olive;
+}
+
+/* uncommon colors */
+
+aliceblue {
+  display: inline;
+  color: aliceblue;
+}
+antiquewhite {
+  display: inline;
+  color: antiquewhite;
+}
+azure {
+  display: inline;
+  color: azure;
+}
+beige {
+  display: inline;
+  color: beige;
+}
+bisque {
+  display: inline;
+  color: bisque;
+}
+blanchedalmond {
+  display: inline;
+  color: blanchedalmond;
+}
+blueviolet {
+  display: inline;
+  color: blueviolet;
+}
+brown {
+  display: inline;
+  color: brown;
+}
+burlywood {
+  display: inline;
+  color: burlywood;
+}
+cadetblue {
+  display: inline;
+  color: cadetblue;
+}
+chartreuse {
+  display: inline;
+  color: chartreuse;
+}
+chocolate {
+  display: inline;
+  color: chocolate;
+}
+coral {
+  display: inline;
+  color: coral;
+}
+cornflowerblue {
+  display: inline;
+  color: cornflowerblue;
+}
+cornsilk {
+  display: inline;
+  color: cornsilk;
+}
+crimson {
+  display: inline;
+  color: crimson;
+}
+cyan {
+  display: inline;
+  color: cyan;
+}
+darkblue {
+  display: inline;
+  color: darkblue;
+}
+darkcyan {
+  display: inline;
+  color: darkcyan;
+}
+darkgoldenrod {
+  display: inline;
+  color: darkgoldenrod;
+}
+darkgray {
+  display: inline;
+  color: darkgray;
+}
+darkgreen {
+  display: inline;
+  color: darkgreen;
+}
+darkkhaki {
+  display: inline;
+  color: darkkhaki;
+}
+darkmagenta {
+  display: inline;
+  color: darkmagenta;
+}
+darkolivegreen {
+  display: inline;
+  color: darkolivegreen;
+}
+darkorange {
+  display: inline;
+  color: darkorange;
+}
+darkorchid {
+  display: inline;
+  color: darkorchid;
+}
+darkred {
+  display: inline;
+  color: darkred;
+}
+darksalmon {
+  display: inline;
+  color: darksalmon;
+}
+darkseagreen {
+  display: inline;
+  color: darkseagreen;
+}
+darkslateblue {
+  display: inline;
+  color: darkslateblue;
+}
+darkslategray {
+  display: inline;
+  color: darkslategray;
+}
+darkturquoise {
+  display: inline;
+  color: darkturquoise;
+}
+darkviolet {
+  display: inline;
+  color: darkviolet;
+}
+deeppink {
+  display: inline;
+  color: deeppink;
+}
+deepskyblue {
+  display: inline;
+  color: deepskyblue;
+}
+dimgray {
+  display: inline;
+  color: dimgray;
+}
+dodgerblue {
+  display: inline;
+  color: dodgerblue;
+}
+firebrick {
+  display: inline;
+  color: firebrick;
+}
+floralwhite {
+  display: inline;
+  color: floralwhite;
+}
+forestgreen {
+  display: inline;
+  color: forestgreen;
+}
+gainsboro {
+  display: inline;
+  color: gainsboro;
+}
+ghostwhite {
+  display: inline;
+  color: ghostwhite;
+}
+gold {
+  display: inline;
+  color: gold;
+}
+goldenrod {
+  display: inline;
+  color: goldenrod;
+}
+greenyellow {
+  display: inline;
+  color: greenyellow;
+}
+honeydew {
+  display: inline;
+  color: honeydew;
+}
+hotpink {
+  display: inline;
+  color: hotpink;
+}
+indianred {
+  display: inline;
+  color: indianred;
+}
+indigo {
+  display: inline;
+  color: indigo;
+}
+ivory {
+  display: inline;
+  color: ivory;
+}
+khaki {
+  display: inline;
+  color: khaki;
+}
+lavender {
+  display: inline;
+  color: lavender;
+}
+lavenderblush {
+  display: inline;
+  color: lavenderblush;
+}
+lawngreen {
+  display: inline;
+  color: lawngreen;
+}
+lemonchiffon {
+  display: inline;
+  color: lemonchiffon;
+}
+lightblue {
+  display: inline;
+  color: lightblue;
+}
+lightcoral {
+  display: inline;
+  color: lightcoral;
+}
+lightcyan {
+  display: inline;
+  color: lightcyan;
+}
+lightgoldenrodyellow {
+  display: inline;
+  color: lightgoldenrodyellow;
+}
+lightgray {
+  display: inline;
+  color: lightgray;
+}
+lightgreen {
+  display: inline;
+  color: lightgreen;
+}
+lightpink {
+  display: inline;
+  color: lightpink;
+}
+lightsalmon {
+  display: inline;
+  color: lightsalmon;
+}
+lightseagreen {
+  display: inline;
+  color: lightseagreen;
+}
+lightskyblue {
+  display: inline;
+  color: lightskyblue;
+}
+lightslategray {
+  display: inline;
+  color: lightslategray;
+}
+lightsteelblue {
+  display: inline;
+  color: lightsteelblue;
+}
+lightyellow {
+  display: inline;
+  color: lightyellow;
+}
+limegreen {
+  display: inline;
+  color: limegreen;
+}
+linen {
+  display: inline;
+  color: linen;
+}
+magenta {
+  display: inline;
+  color: magenta;
+}
+mediumaquamarine {
+  display: inline;
+  color: mediumaquamarine;
+}
+mediumblue {
+  display: inline;
+  color: mediumblue;
+}
+mediumorchid {
+  display: inline;
+  color: mediumorchid;
+}
+mediumpurple {
+  display: inline;
+  color: mediumpurple;
+}
+mediumseagreen {
+  display: inline;
+  color: mediumseagreen;
+}
+mediumslateblue {
+  display: inline;
+  color: mediumslateblue;
+}
+mediumspringgreen {
+  display: inline;
+  color: mediumspringgreen;
+}
+mediumturquoise {
+  display: inline;
+  color: mediumturquoise;
+}
+mediumvioletred {
+  display: inline;
+  color: mediumvioletred;
+}
+midnightblue {
+  display: inline;
+  color: midnightblue;
+}
+mintcream {
+  display: inline;
+  color: mintcream;
+}
+mistyrose {
+  display: inline;
+  color: mistyrose;
+}
+moccasin {
+  display: inline;
+  color: moccasin;
+}
+navajowhite {
+  display: inline;
+  color: navajowhite;
+}
+oldlace {
+  display: inline;
+  color: oldlace;
+}
+orange {
+  display: inline;
+  color: orange;
+}
+orangered {
+  display: inline;
+  color: orangered;
+}
+orchid {
+  display: inline;
+  color: orchid;
+}
+palegoldenrod {
+  display: inline;
+  color: palegoldenrod;
+}
+palegreen {
+  display: inline;
+  color: palegreen;
+}
+paleturquoise {
+  display: inline;
+  color: paleturquoise;
+}
+palevioletred {
+  display: inline;
+  color: palevioletred;
+}
+papayawhip {
+  display: inline;
+  color: papayawhip;
+}
+peachpuff {
+  display: inline;
+  color: peachpuff;
+}
+peru {
+  display: inline;
+  color: peru;
+}
+pink {
+  display: inline;
+  color: pink;
+}
+plum {
+  display: inline;
+  color: plum;
+}
+powderblue {
+  display: inline;
+  color: powderblue;
+}
+rosybrown {
+  display: inline;
+  color: rosybrown;
+}
+royalblue {
+  display: inline;
+  color: royalblue;
+}
+saddlebrown {
+  display: inline;
+  color: saddlebrown;
+}
+salmon {
+  display: inline;
+  color: salmon;
+}
+sandybrown {
+  display: inline;
+  color: sandybrown;
+}
+seagreen {
+  display: inline;
+  color: seagreen;
+}
+seashell {
+  display: inline;
+  color: seashell;
+}
+sienna {
+  display: inline;
+  color: sienna;
+}
+skyblue {
+  display: inline;
+  color: skyblue;
+}
+slateblue {
+  display: inline;
+  color: slateblue;
+}
+slategray {
+  display: inline;
+  color: slategray;
+}
+snow {
+  display: inline;
+  color: snow;
+}
+springgreen {
+  display: inline;
+  color: springgreen;
+}
+steelblue {
+  display: inline;
+  color: steelblue;
+}
+tan {
+  display: inline;
+  color: tan;
+}
+thistle {
+  display: inline;
+  color: thistle;
+}
+tomato {
+  display: inline;
+  color: tomato;
+}
+turquoise {
+  display: inline;
+  color: turquoise;
+}
+violet {
+  display: inline;
+  color: violet;
+}
+wheat {
+  display: inline;
+  color: wheat;
+}
+whitesmoke {
+  display: inline;
+  color: whitesmoke;
+}
+yellowgreen {
+  display: inline;
+  color: yellowgreen;
+}
+rainbow {
+  background: linear-gradient(
+    to right,
+    red,
+    orange,
+    yellow,
+    green,
+    blue,
+    indigo,
+    violet
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+  display: inline;
+}
+glow {
+  text-shadow: 0 0 10px cyan;
+  display: inline;
+  color: cyan;
+}

@@ -1,0 +1,9 @@
+{
+  "name": "cct-css",
+  "version": "1.4.0",
+  "description": "Custom CSS file with extended HTML5 tags support",
+  "main": "cct.css",
+  "keywords": ["css", "html5", "custom-tags", "cct"],
+  "author": "silent syntax",
+  "license": "MIT"
+}
